@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environments and secrets
+.env
+.venv/
+venv/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local data, models, logs, and Milvus volumes
+data/raw/*
+data/processed/*
+data/evaluation/*
+models/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+logs/
+*.log
+infra/milvus/volumes/

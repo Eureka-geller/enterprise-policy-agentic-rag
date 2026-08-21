@@ -1,0 +1,2 @@
+llama-index-core==0.14.24
+pymilvus==2.6.17
